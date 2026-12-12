@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <title>InteractUp</title>
+  <rect width="180" height="180" rx="40" fill="#17213c"/>
+  <circle cx="90" cy="90" r="72" fill="none" stroke="#f4f7f3" stroke-width="9"/>
+  <circle cx="62" cy="61" r="11" fill="#f4f7f3"/>
+  <rect x="53" y="82" width="18" height="49" rx="7" fill="#f4f7f3"/>
+  <path d="M96 82v28a18 18 0 0 0 36 0V82" fill="none" stroke="#c8f36c" stroke-linecap="round" stroke-width="18"/>
+</svg>
